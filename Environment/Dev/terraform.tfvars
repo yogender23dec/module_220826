@@ -7,6 +7,10 @@ rg2 = {
     name     = "rg-tcs-prod"
     location = "central india"
   }
+  rg3 = {
+    name     = "rg-yogender"
+    location = "central india"
+  }
 }
 
 Vnets = {
